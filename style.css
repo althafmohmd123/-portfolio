@@ -1,0 +1,44 @@
+body{
+
+background-color: rgb(253, 248, 248);
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+margin: 5%;
+
+
+
+
+}
+
+
+.MAIN{
+width: auto;
+height: auto;
+background-color: rgb(200, 45, 45);
+padding: 20px;
+border: 1px;
+border-color: black;
+border-style: solid;
+}
+
+
+h2{
+    font-size: 12px;
+    color: rgb(1, 12, 11);
+}
+
+
+p{
+    font-size: 8px;
+}
+
+.photo{
+    width: 120px;
+    height: 120px;
+    background-color: rgb(21, 20, 20);
+    border-radius: 300px;
+}
+
+h3{
+    font-size: 13px;
+    color: rgb(17, 17, 15);
+}
